@@ -1,0 +1,9 @@
+# Core simulation dependencies
+numpy==2.4.4
+scipy==1.17.1
+matplotlib==3.10.8
+control==0.10.2
+
+# Visualization and document generation
+pillow==12.2.0
+python-docx

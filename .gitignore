@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+
+run/*.png
+run/*.gif
+run/*.mp4
+
+Figure_1.png
+Figure_2.png
+simulation_results.png
+
+docs/_formula_assets/*.png
+docs/*.docx
